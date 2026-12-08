@@ -62,7 +62,3 @@ npm start
 - ✅ Delivered a fully functional **booking engine** with peak/off-peak dynamic pricing logic
 - ✅ Implemented **admin financial reporting** dashboard for revenue and booking analytics
 - ✅ Achieved **37 successful deployments** with CI/CD pipeline integration
-
----
-
-> 🔗 **Developer:** [Kalyankumar Sandireddy](https://kalyankumar-sandireddy.online) | [LinkedIn](https://www.linkedin.com/in/kalyankumar-sandireddy-400681176)
